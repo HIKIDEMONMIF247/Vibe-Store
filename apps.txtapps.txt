@@ -1,0 +1,3 @@
+7-Zip | Быстрый архиватор (официальный сайт 7-zip.org) | https://www.7-zip.org/a/7z2408-x64.exe
+Notepad++ | Легкий редактор кода с подсветкой | https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.7.5/npp.8.7.5.Installer.x64.exe
+PuTTY | Клиент для подключения к серверам | https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe
